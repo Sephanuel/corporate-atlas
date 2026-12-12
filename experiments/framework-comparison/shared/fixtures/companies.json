@@ -1,0 +1,57 @@
+
+{
+  "dataset_version": "1.0.0",
+  "dataset_type": "fictional_test_data",
+  "companies": [
+    {
+      "id": "COMP-001",
+      "name": "Atlas Holdings Ltd.",
+      "country": "India",
+      "industry": "Conglomerate",
+      "description": "A fictional parent company used for testing corporate ownership relationships.",
+      "company_type": "private_limited",
+      "status": "active",
+      "verification_status": "verified"
+    },
+    {
+      "id": "COMP-002",
+      "name": "Atlas Energy Ltd.",
+      "country": "India",
+      "industry": "Energy",
+      "description": "A fictional energy company majority-owned by Atlas Holdings Ltd.",
+      "company_type": "private_limited",
+      "status": "active",
+      "verification_status": "verified"
+    },
+    {
+      "id": "COMP-003",
+      "name": "Atlas Foods Ltd.",
+      "country": "India",
+      "industry": "Food Processing",
+      "description": "A fictional food processing company majority-owned by Atlas Holdings Ltd.",
+      "company_type": "private_limited",
+      "status": "active",
+      "verification_status": "verified"
+    },
+    {
+      "id": "COMP-004",
+      "name": "Atlas Digital Ltd.",
+      "country": "India",
+      "industry": "Technology",
+      "description": "A fictional technology company with a minority ownership relationship involving Atlas Holdings Ltd.",
+      "company_type": "private_limited",
+      "status": "active",
+      "verification_status": "verified"
+    },
+    {
+      "id": "COMP-005",
+      "name": "Meridian Technologies Ltd.",
+      "country": "India",
+      "industry": "Information Technology",
+      "description": "A fictional independent technology company with no ownership relationship to Atlas Holdings Ltd.",
+      "company_type": "private_limited",
+      "status": "active",
+      "verification_status": "verified"
+    }
+  ]
+}
