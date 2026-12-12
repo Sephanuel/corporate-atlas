@@ -1,0 +1,36 @@
+
+{
+  "dataset_version": "1.0.0",
+  "sources": [
+    {
+      "id": "SRC-001",
+      "title": "Atlas Energy Ownership Statement",
+      "publisher": "Atlas Holdings Research Archive",
+      "source_type": "fictional_corporate_document",
+      "publication_date": "2024-01-15",
+      "url": null,
+      "description": "Fictional document created for testing a verified ownership relationship.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "SRC-002",
+      "title": "Atlas Foods Shareholding Disclosure",
+      "publisher": "Atlas Holdings Research Archive",
+      "source_type": "fictional_corporate_document",
+      "publication_date": "2024-03-15",
+      "url": null,
+      "description": "Fictional document created for testing a verified ownership relationship.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "SRC-003",
+      "title": "Atlas Digital Ownership Report",
+      "publisher": "Atlas Industry Research",
+      "source_type": "fictional_research_report",
+      "publication_date": "2024-06-15",
+      "url": null,
+      "description": "Fictional research report used to test a reported but not independently verified ownership relationship.",
+      "verification_status": "reported"
+    }
+  ]
+}
