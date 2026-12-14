@@ -65,24 +65,23 @@ async function main(): Promise<void> {
     const sourceResult =
       SourceDatasetSchema.safeParse(rawSources);
 
-    let schemaFailed = false;
-
-    if (!companyResult.success) {
+        if (!companyResult.success) {
       printSchemaErrors("Companies", companyResult.error.issues);
-      schemaFailed = true;
     }
 
     if (!ownershipResult.success) {
       printSchemaErrors("Ownership relationships", ownershipResult.error.issues);
-      schemaFailed = true;
     }
 
     if (!sourceResult.success) {
       printSchemaErrors("Sources", sourceResult.error.issues);
-      schemaFailed = true;
     }
 
-    if (schemaFailed) {
+    if (
+      !companyResult.success ||
+      !ownershipResult.success ||
+      !sourceResult.success
+    ) {
       throw new Error("One or more fixture schemas failed validation.");
     }
 

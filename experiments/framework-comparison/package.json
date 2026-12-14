@@ -4,5 +4,8 @@
   "private": true,
   "workspaces": [
     "shared/validation"
-  ]
+  ],
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
 }
