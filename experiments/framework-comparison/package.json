@@ -3,7 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "workspaces": [
-    "shared/validation"
+    "shared/validation",
+    "nextjs-app"
   ],
   "allowScripts": {
     "esbuild@0.28.2": true
