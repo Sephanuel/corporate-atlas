@@ -5,5 +5,5 @@
  * fixture validation package.
  */
 
-export * from "./schemas.js";
-export * from "./integrity.js";
+export * from "./schemas";
+export * from "./integrity";
